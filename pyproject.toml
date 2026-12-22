@@ -60,7 +60,7 @@ cpu = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/kamera-linux/vogel-model-trainer"
+Homepage = "https://kamera-linux.de/vogel-model-trainer/"
 Repository = "https://github.com/kamera-linux/vogel-model-trainer"
 Issues = "https://github.com/kamera-linux/vogel-model-trainer/issues"
 
